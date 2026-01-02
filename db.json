@@ -1,0 +1,108 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": "25",
+      "image": "https://images.pexels.com/photos/26732223/pexels-photo-26732223.jpeg",
+      "body": "A sleek wireless mouse with ergonomic design and long battery life."
+    },
+    {
+      "id": "2",
+      "name": " Keyboard",
+      "category": "Electronics",
+      "price": "100",
+      "image": "https://cdn.thewirecutter.com/wp-content/media/2025/03/BEST-MECHANICAL-KEYBOARDS-2048px-0673.jpg",
+      "body": "RGB backlit mechanical keyboard with blue switches for gamers and users . mmmmmmmmmmmmmmmmmmmmmmmmm بلللللللللللللللللللللللللل"
+    },
+    {
+      "id": "3",
+      "name": "Running Shoes",
+      "category": "Sports",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "body": "Lightweight running shoes with breathable mesh and cushioned soles."
+    },
+    {
+      "id": "4",
+      "name": "camera",
+      "category": "Electronics",
+      "price": 499.99,
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D",
+      "body": "A camera is a device that captures and records images and videos using "
+    },
+    {
+      "id": "5",
+      "name": "Backpack",
+      "category": "Accessories",
+      "price": "45",
+      "image": "https://images.unsplash.com/photo-1547949003-9792a18a2601?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzJ8fGJhY2twYWNrfGVufDB8fDB8fHww",
+      "body": "Durable backpack with multiple compartments and waterproof fabric. "
+    },
+    {
+      "id": "6",
+      "name": "Wrist Watch",
+      "category": "Fashion",
+      "price": 120,
+      "image": "https://t4.ftcdn.net/jpg/15/53/76/33/240_F_1553763362_tTiHdyprTSHSq5uCINUsVflrAcYMezuo.jpg",
+      "body": "Stylish analog wrist watch with stainless steel strap and water resistance."
+    },
+    {
+      "id": "7",
+      "name": "shoes",
+      "category": "Sports",
+      "price": 45.5,
+      "image": "https://images.unsplash.com/photo-1595341888016-a392ef81b7de?q=80&w=1179&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "body": "Portable Bluetooth speaker with deep bass and 12-hour battery life."
+    },
+    {
+      "id": "8",
+      "name": "Coffee Maker",
+      "category": "Home Appliances",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1641154650778-72db973d97ac?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDV8fGNvZmZlZSUyMG1hY2hpbmV8ZW58MHx8MHx8fDA%3D",
+      "body": "Automatic coffee maker with programmable timer and reusable filter."
+    },
+    {
+      "id": "9",
+      "name": "Sunglasses",
+      "category": "Fashion",
+      "price": 29.99,
+      "image": "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fHByb2R1Y3R8ZW58MHx8MHx8fDA%3D",
+      "body": "UV400 protection sunglasses with lightweight frame and polarized lenses."
+    },
+    {
+      "id": "10",
+      "name": "Gaming Chair",
+      "category": "Furniture",
+      "price": 199.99,
+      "image": "https://images.unsplash.com/photo-1628358011851-c85d8fa59557?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGdhbWluZyUyMGNoYWlyfGVufDB8fDB8fHww",
+      "body": "Ergonomic gaming chair with adjustable height, lumbar support, and footrest."
+    },
+    {
+      "id": "2025-08-30T04:45:50.388Z",
+      "name": "iphone",
+      "price": "1200",
+      "body": "iPhones offer strong performance, a streamlined user-friendly interface,",
+      "image": "https://images.unsplash.com/photo-1600513138976-d1c9cd149fe8?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxjb2xsZWN0aW9uLXBhZ2V8NHw0OTM1ODA3fHxlbnwwfHx8fHw%3D",
+      "category": "Electronics"
+    },
+    {
+      "id": "2025-09-02T13:57:06.031Z",
+      "name": " Wooden Chair",
+      "price": 200,
+      "body": "A chair is a piece of furniture designed to seat one person, typically with a back, seat, and four legs",
+      "image": "https://plus.unsplash.com/premium_photo-1705169919394-a950049cbbdb?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fHdvb2RlbiUyMGNoYWlyfGVufDB8fDB8fHww",
+      "category": "Furniture"
+    },
+    {
+      "id": "2025-09-08T22:24:15.063Z",
+      "name": "Headphone",
+      "price": "200",
+      "body": "A sleek wireless mouse with ergonomic design and long battery life.",
+      "image": "https://plus.unsplash.com/premium_photo-1679913792906-13ccc5c84d44?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cHJvZHVjdHxlbnwwfHwwfHx8MA%3D%3D",
+      "category": "Electronics"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+.navbar {
+background: linear-gradient(90deg, #82878b, #808d94, #bcc2c7);
+  padding: 1rem 2rem;
+}
+
+.navbar-brand {
+  font-size: 2.3rem;
+  font-weight: bold;
+  color: #01080f;
+}
+.navbar-brand:hover {
+  color: #e7ecf5; 
+}
+
+
+

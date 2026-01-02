@@ -1,0 +1,29 @@
+
+
+
+.container h1.text-center {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #10141d;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.container .mb-3 .btn-primary {
+  padding: 0.75rem 1.5rem;
+  background-color: #1484ed;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.container .mb-3 .btn-primary:hover {
+  background-color: #12b20a;
+  transform: translateY(-2px);
+}
+
+body {
+  background: linear-gradient(135deg, #7ad9de 0%, #abbd6a 100%);
+  min-height: 100vh;
+}
